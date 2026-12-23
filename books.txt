@@ -1,0 +1,5 @@
+B001|Python Crash Course|Eric Matthes|Programming|3|3
+B002|Learning SQL|Alan Beaulieu|Database|2|2
+B003|Wings of Fire|A P J Abdul Kalam|Biography|2|2
+B004|Data Structures Using C|Reema Thareja|Programming|2|2
+B005|The Alchemist|Paulo Coelho|Fiction|1|1
